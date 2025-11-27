@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Колело на късмета</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Open Graph meta тагове за Facebook -->
+<meta property="og:title" content="Колело на късмета">
+<meta property="og:description" content="Завърти колелото и виж твоя късмет! Вдъхновяващи мисли, забавни късмети и фойерверки за страхотен ден.">
+<meta property="og:image" content="https://username.github.io/repo-name/logo.png">
+<meta property="og:url" content="https://username.github.io/repo-name/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bg_BG">
+
+</head>
+<body>
+
+<div id="wheel-container">
+  <div id="wheel"></div>
+  <img id="logo" src="logo.png" alt="Baby Palm лого">
+  <div id="pointer"></div>
+</div>
+
+<div class="controls">
+  <button id="spinBtn">Завърти</button>
+  <button id="shareBtn">Сподели във Facebook</button>
+</div>
+
+<div id="popup" class="popup">
+  <div class="popup-inner">
+    <div id="fortuneText"></div>
+    <button id="closePopup">Затвори</button>
+  </div>
+</div>
+
+<canvas id="fxCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
